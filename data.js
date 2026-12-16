@@ -203,7 +203,7 @@ const AXIE_DATA = [
     "isMorphed": true,
     "morphParts": null,
     "morphGenesHex": "0x70002404060c20c00000003001020a1400a000100002801030a000300102021440c000300102081840a0003001028214408000300101061400a",
-    "level": 57
+    "level": 58
   },
   {
     "id": "46502",
@@ -7409,7 +7409,7 @@ const AXIE_DATA = [
     "isMorphed": false,
     "morphParts": null,
     "morphGenesHex": null,
-    "level": 23
+    "level": 24
   },
   {
     "id": "11419767",
@@ -18489,7 +18489,7 @@ const AXIE_DATA = [
     "isMorphed": true,
     "morphParts": null,
     "morphGenesHex": "0x180000000000070001c0c04080100000000100102081020a000100100841020a0001001020a183080003001020010108000300102881030a000300101001850c",
-    "level": 45
+    "level": 46
   },
   {
     "id": "3596810",
