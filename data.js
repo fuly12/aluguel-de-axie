@@ -426,28 +426,6 @@ const AXIE_DATA = [
     "level": 50
   },
   {
-    "id": "317566",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-bookworm",
-      "ears": "ears-gill",
-      "mouth": "mouth-risky-fish",
-      "horn": "horn-shoal-star",
-      "back": "back-perch",
-      "tail": "tail-navaga"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 19
-  },
-  {
     "id": "363299",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Plant",
@@ -792,50 +770,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 57
-  },
-  {
-    "id": "1102811",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Bird",
-    "parts": {
-      "eyes": "eyes-gecko",
-      "ears": "ears-owl",
-      "mouth": "mouth-little-owl",
-      "horn": "horn-kestrel",
-      "back": "back-pigeon-post",
-      "tail": "tail-granmas-fan"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
-    "id": "1119489",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-little-peas",
-      "ears": "ears-pogona",
-      "mouth": "mouth-lam",
-      "horn": "horn-oranda",
-      "back": "back-goldfish",
-      "tail": "tail-thorny-caterpillar"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
   },
   {
     "id": "1161482",
@@ -1300,28 +1234,6 @@ const AXIE_DATA = [
     "level": 19
   },
   {
-    "id": "1949499",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-zeal",
-      "ears": "ears-gill",
-      "mouth": "mouth-piranha",
-      "horn": "horn-caterpillars",
-      "back": "back-cupid",
-      "tail": "tail-feather-fan"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 19
-  },
-  {
     "id": "2035356",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Plant",
@@ -1474,50 +1386,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 7
-  },
-  {
-    "id": "2320756",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-telescope",
-      "ears": "ears-gill",
-      "mouth": "mouth-lam",
-      "horn": "horn-oranda",
-      "back": "back-goldfish",
-      "tail": "tail-yam"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
-    "id": "2324671",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-bookworm",
-      "ears": "ears-bubblemaker",
-      "mouth": "mouth-lam",
-      "horn": "horn-oranda",
-      "back": "back-goldfish",
-      "tail": "tail-fish-snack"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
   },
   {
     "id": "2345123",
@@ -2236,28 +2104,6 @@ const AXIE_DATA = [
     "level": 9
   },
   {
-    "id": "3445276",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-neo",
-      "ears": "ears-inkling",
-      "mouth": "mouth-risky-fish",
-      "horn": "horn-shoal-star",
-      "back": "back-goldfish",
-      "tail": "tail-carrot"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 19
-  },
-  {
     "id": "3495516",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Plant",
@@ -2852,28 +2698,6 @@ const AXIE_DATA = [
     "level": 9
   },
   {
-    "id": "4310173",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-telescope",
-      "ears": "ears-lotus",
-      "mouth": "mouth-risky-fish",
-      "horn": "horn-shoal-star",
-      "back": "back-goldfish",
-      "tail": "tail-navaga"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
     "id": "4348582",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Plant",
@@ -3020,28 +2844,6 @@ const AXIE_DATA = [
       "horn": "horn-teal-shell",
       "back": "back-goldfish",
       "tail": "tail-navaga"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
-    "id": "4795825",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-clear",
-      "ears": "ears-bubblemaker",
-      "mouth": "mouth-lam",
-      "horn": "horn-oranda",
-      "back": "back-goldfish",
-      "tail": "tail-gila"
     },
     "bodyShape": "Normal",
     "specialGenes": [],
@@ -3342,28 +3144,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 1
-  },
-  {
-    "id": "5210821",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-tricky",
-      "ears": "ears-gill",
-      "mouth": "mouth-risky-fish",
-      "horn": "horn-shoal-star",
-      "back": "back-goldfish",
-      "tail": "tail-koi"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
   },
   {
     "id": "5226449",
@@ -4106,28 +3886,6 @@ const AXIE_DATA = [
       "horn": "horn-leaf-bug",
       "back": "back-pumpkin",
       "tail": "tail-yam"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
-    "id": "6393690",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-clear",
-      "ears": "ears-inkling",
-      "mouth": "mouth-risky-fish",
-      "horn": "horn-shoal-star",
-      "back": "back-goldfish",
-      "tail": "tail-shiba"
     },
     "bodyShape": "Normal",
     "specialGenes": [],
@@ -5984,28 +5742,6 @@ const AXIE_DATA = [
     "level": 9
   },
   {
-    "id": "10144966",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-telescope",
-      "ears": "ears-tiny-fan",
-      "mouth": "mouth-goda",
-      "horn": "horn-watermelon",
-      "back": "back-kingfisher",
-      "tail": "tail-nimo"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
     "id": "10165474",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Aquatic",
@@ -7766,28 +7502,6 @@ const AXIE_DATA = [
     "level": 39
   },
   {
-    "id": "11602225",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Mech",
-    "parts": {
-      "eyes": "eyes-chubby",
-      "ears": "ears-lotus-2",
-      "mouth": "mouth-mosquito",
-      "horn": "horn-little-branch",
-      "back": "back-raven",
-      "tail": "tail-twin-tail"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 10
-  },
-  {
     "id": "11607809",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Dawn",
@@ -9286,28 +9000,6 @@ const AXIE_DATA = [
     "level": 37
   },
   {
-    "id": "12163292",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Plant",
-    "parts": {
-      "eyes": "eyes-lucas",
-      "ears": "ears-sakura",
-      "mouth": "mouth-goda",
-      "horn": "horn-antenna",
-      "back": "back-pumpkin",
-      "tail": "tail-ant"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 10
-  },
-  {
     "id": "12170865",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Plant",
@@ -10274,50 +9966,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 2
-  },
-  {
-    "id": "12233599",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Dawn",
-    "parts": {
-      "eyes": "eyes-nerdy",
-      "ears": "ears-belieber",
-      "mouth": "mouth-square-teeth",
-      "horn": "horn-bumpy",
-      "back": "back-sponge",
-      "tail": "tail-cloud"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 1
-  },
-  {
-    "id": "12234203",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Bug",
-    "parts": {
-      "eyes": "eyes-nerdy",
-      "ears": "ears-ear-breathing",
-      "mouth": "mouth-nut-cracker",
-      "horn": "horn-lagging",
-      "back": "back-anemone",
-      "tail": "tail-nut-cracker"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
   },
   {
     "id": "12234838",
@@ -13114,28 +12762,6 @@ const AXIE_DATA = [
     "level": 10
   },
   {
-    "id": "8897549",
-    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-clear",
-      "ears": "ears-nimo",
-      "mouth": "mouth-lam",
-      "horn": "horn-anemone",
-      "back": "back-anemone",
-      "tail": "tail-nimo"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 16
-  },
-  {
     "id": "9036304",
     "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
     "class": "Bug",
@@ -14082,28 +13708,6 @@ const AXIE_DATA = [
     "level": 15
   },
   {
-    "id": "11714518",
-    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
-    "class": "Bug",
-    "parts": {
-      "eyes": "eyes-cucumber-slice",
-      "ears": "ears-earwing",
-      "mouth": "mouth-tiny-turtle",
-      "horn": "horn-scaly-spoon",
-      "back": "back-green-thorns",
-      "tail": "tail-yam-2"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 15
-  },
-  {
     "id": "11715282",
     "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
     "class": "Dawn",
@@ -14366,32 +13970,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 29
-  },
-  {
-    "id": "11847846",
-    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
-    "class": "Bird",
-    "parts": {
-      "eyes": "eyes-confused-2",
-      "ears": "ears-swirl-2",
-      "mouth": "mouth-poisonous-pincer-2",
-      "horn": "horn-leaf-bug",
-      "back": "back-garish-worm",
-      "tail": "tail-nimo-2"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [
-      "Nightmare"
-    ],
-    "collectible": true,
-    "genesisTitle": null,
-    "genesisParts": {
-      "Nightmare": 1
-    },
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 58
   },
   {
     "id": "11877094",
@@ -15284,28 +14862,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 33
-  },
-  {
-    "id": "12058913",
-    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
-    "class": "Dawn",
-    "parts": {
-      "eyes": "eyes-sleepless",
-      "ears": "ears-gill",
-      "mouth": "mouth-hungry-bird",
-      "horn": "horn-eggshell",
-      "back": "back-pigeon-post",
-      "tail": "tail-shrimp"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 28
   },
   {
     "id": "12068704",
@@ -16584,32 +16140,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 19
-  },
-  {
-    "id": "10045639",
-    "ownerWallet": "0x14382aC192687c7c8c15cC471BA3f942B0dae83E",
-    "class": "Dusk",
-    "parts": {
-      "eyes": "eyes-gero-2",
-      "ears": "ears-seaslug",
-      "mouth": "mouth-lam-2",
-      "horn": "horn-anemone",
-      "back": "back-anemone",
-      "tail": "tail-bloodfin-2"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [
-      "Nightmare"
-    ],
-    "collectible": true,
-    "genesisTitle": null,
-    "genesisParts": {
-      "Nightmare": 1
-    },
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 58
   },
   {
     "id": "10328655",
@@ -18536,28 +18066,6 @@ const AXIE_DATA = [
     "level": 9
   },
   {
-    "id": "10374125",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Plant",
-    "parts": {
-      "eyes": "eyes-confused",
-      "ears": "ears-clover",
-      "mouth": "mouth-serious",
-      "horn": "horn-cactus",
-      "back": "back-pumpkin",
-      "tail": "tail-hot-butt"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 19
-  },
-  {
     "id": "10748101",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Plant",
@@ -18800,21 +18308,6 @@ const AXIE_DATA = [
     "level": 1
   },
   {
-    "id": "12266317",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": null,
-    "parts": {},
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 1
-  },
-  {
     "id": "12263588",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Dawn",
@@ -18826,21 +18319,6 @@ const AXIE_DATA = [
       "back": "back-pumpkin",
       "tail": "tail-carrot"
     },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 1
-  },
-  {
-    "id": "12266650",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": null,
-    "parts": {},
     "bodyShape": "Normal",
     "specialGenes": [],
     "collectible": false,
@@ -18966,43 +18444,6 @@ const AXIE_DATA = [
     "level": 9
   },
   {
-    "id": "12267050",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": null,
-    "parts": {},
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 1
-  },
-  {
-    "id": "9688974",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Plant",
-    "parts": {
-      "eyes": "eyes-blossom",
-      "ears": "ears-sakura",
-      "mouth": "mouth-serious",
-      "horn": "horn-cactus",
-      "back": "back-watering-can",
-      "tail": "tail-cattail"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 18
-  },
-  {
     "id": "12160944",
     "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
     "class": "Dusk",
@@ -19023,50 +18464,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 19
-  },
-  {
-    "id": "4438246",
-    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
-    "class": "Reptile",
-    "parts": {
-      "eyes": "eyes-sleepless-2",
-      "ears": "ears-bubblemaker",
-      "mouth": "mouth-tiny-turtle",
-      "horn": "horn-lagging",
-      "back": "back-snail-shell",
-      "tail": "tail-snake-jar"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 29
-  },
-  {
-    "id": "12051239",
-    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
-    "class": "Bird",
-    "parts": {
-      "eyes": "eyes-kotaro-2",
-      "ears": "ears-earwing",
-      "mouth": "mouth-kotaro",
-      "horn": "horn-wing-horn",
-      "back": "back-tri-feather",
-      "tail": "tail-cloud"
-    },
-    "bodyShape": "Fuzzy",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 28
   },
   {
     "id": "2165496",
@@ -19447,28 +18844,6 @@ const AXIE_DATA = [
     "level": 19
   },
   {
-    "id": "1677356",
-    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
-    "class": "Beast",
-    "parts": {
-      "eyes": "eyes-chubby",
-      "ears": "ears-nyan",
-      "mouth": "mouth-goda",
-      "horn": "horn-cerastes",
-      "back": "back-tri-feather",
-      "tail": "tail-carrot-2"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 10
-  },
-  {
     "id": "6125679",
     "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
     "class": "Plant",
@@ -19511,28 +18886,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 10
-  },
-  {
-    "id": "12262933",
-    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
-    "class": "Reptile",
-    "parts": {
-      "eyes": "eyes-clear",
-      "ears": "ears-beetle-spike",
-      "mouth": "mouth-pincer",
-      "horn": "horn-bumpy",
-      "back": "back-shiitake",
-      "tail": "tail-hatsune"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 1
   },
   {
     "id": "12264107",
@@ -19907,28 +19260,6 @@ const AXIE_DATA = [
     "level": 21
   },
   {
-    "id": "1037506",
-    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
-    "class": "Dusk",
-    "parts": {
-      "eyes": "eyes-papi",
-      "ears": "ears-clover",
-      "mouth": "mouth-square-teeth",
-      "horn": "horn-rose-bud",
-      "back": "back-hermit",
-      "tail": "tail-tiny-dino"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
     "id": "8046354",
     "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
     "class": "Dusk",
@@ -20201,50 +19532,6 @@ const AXIE_DATA = [
     "level": 57
   },
   {
-    "id": "4339810",
-    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
-    "class": "Beast",
-    "parts": {
-      "eyes": "eyes-chubby",
-      "ears": "ears-ear-breathing",
-      "mouth": "mouth-nut-cracker",
-      "horn": "horn-imp",
-      "back": "back-ronin",
-      "tail": "tail-wall-gecko"
-    },
-    "bodyShape": "Fuzzy",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
-    "id": "9580749",
-    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
-    "class": "Plant",
-    "parts": {
-      "eyes": "eyes-confused",
-      "ears": "ears-rosa",
-      "mouth": "mouth-serious",
-      "horn": "horn-cuckoo",
-      "back": "back-watering-can",
-      "tail": "tail-carrot"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
     "id": "6689343",
     "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
     "class": "Bird",
@@ -20277,28 +19564,6 @@ const AXIE_DATA = [
       "horn": "horn-scaly-spoon",
       "back": "back-green-thorns",
       "tail": "tail-nimo"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 1
-  },
-  {
-    "id": "12263204",
-    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
-    "class": "Bird",
-    "parts": {
-      "eyes": "eyes-papi",
-      "ears": "ears-clover",
-      "mouth": "mouth-kotaro",
-      "horn": "horn-cuckoo",
-      "back": "back-indian-star",
-      "tail": "tail-feather-fan"
     },
     "bodyShape": "Normal",
     "specialGenes": [],
@@ -20460,28 +19725,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 20
-  },
-  {
-    "id": "11906051",
-    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
-    "class": "Dusk",
-    "parts": {
-      "eyes": "eyes-bookworm",
-      "ears": "ears-innocent-lamb",
-      "mouth": "mouth-doubletalk",
-      "horn": "horn-imp",
-      "back": "back-shiitake",
-      "tail": "tail-nimo"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 19
   },
   {
     "id": "11599237",
@@ -20690,28 +19933,6 @@ const AXIE_DATA = [
     "level": 1
   },
   {
-    "id": "12265802",
-    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
-    "class": "Bird",
-    "parts": {
-      "eyes": "eyes-zeal",
-      "ears": "ears-early-bird",
-      "mouth": "mouth-herbivore",
-      "horn": "horn-eggshell",
-      "back": "back-garish-worm",
-      "tail": "tail-the-last-one"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 1
-  },
-  {
     "id": "11641211",
     "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
     "class": "Beast",
@@ -20736,5 +19957,1823 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": "0x10002404050c2080000000300042020820a000206101081010800030004304080020003000828014508000300081000c20c000100102041420a",
     "level": 54
+  },
+  {
+    "id": "12238180",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Beast",
+    "parts": {
+      "eyes": "eyes-zeal",
+      "ears": "ears-small-frill",
+      "mouth": "mouth-axie-kiss",
+      "horn": "horn-imp",
+      "back": "back-ronin",
+      "tail": "tail-thorny-caterpillar"
+    },
+    "bodyShape": "Fuzzy",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 7
+  },
+  {
+    "id": "12270991",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Beast",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-nyan",
+      "mouth": "mouth-lam",
+      "horn": "horn-incisor",
+      "back": "back-pigeon-post",
+      "tail": "tail-pupae"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 1
+  },
+  {
+    "id": "11778126",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Mech",
+    "parts": {
+      "eyes": "eyes-tricky",
+      "ears": "ears-innocent-lamb",
+      "mouth": "mouth-poisonous-pincer-2",
+      "horn": "horn-feather-spear",
+      "back": "back-indian-star-2",
+      "tail": "tail-twin-tail"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 39
+  },
+  {
+    "id": "12120841",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Dusk",
+    "parts": {
+      "eyes": "eyes-hazy-2",
+      "ears": "ears-friezard-2",
+      "mouth": "mouth-silence-whisper",
+      "horn": "horn-strawberry-shortcake-2",
+      "back": "back-green-thorns-2",
+      "tail": "tail-cottontail"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": true,
+    "morphParts": null,
+    "morphGenesHex": "0x90000000000001000140a0500300000000020610102045020001000c2800830a00030014102103060003000c20a0c5060003001418a0c506000100000840440a",
+    "level": 50
+  },
+  {
+    "id": "12029349",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Dawn",
+    "parts": {
+      "eyes": "eyes-nerdy-2",
+      "ears": "ears-innocent-lamb",
+      "mouth": "mouth-silence-whisper",
+      "horn": "horn-strawberry-shortcake-2",
+      "back": "back-turnip-2",
+      "tail": "tail-earwig-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 57
+  },
+  {
+    "id": "11459378",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-flower-sunglasses",
+      "ears": "ears-coca",
+      "mouth": "mouth-bubble-fish",
+      "horn": "horn-strawberry-ice-cream",
+      "back": "back-beach-ball",
+      "tail": "tail-cotton-candy"
+    },
+    "bodyShape": "Wavy",
+    "specialGenes": [
+      "Summer2022"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Summer2022": 6
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 14
+  },
+  {
+    "id": "2641068",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-risky-bird",
+      "mouth": "mouth-lam",
+      "horn": "horn-babylonia",
+      "back": "back-goldfish",
+      "tail": "tail-koi"
+    },
+    "bodyShape": "Curly",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 19
+  },
+  {
+    "id": "12270100",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-belieber",
+      "mouth": "mouth-square-teeth",
+      "horn": "horn-bumpy",
+      "back": "back-sponge",
+      "tail": "tail-shiba"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 1
+  },
+  {
+    "id": "12269935",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Dawn",
+    "parts": {
+      "eyes": "eyes-chubby",
+      "ears": "ears-belieber",
+      "mouth": "mouth-cute-bunny",
+      "horn": "horn-bumpy",
+      "back": "back-sponge",
+      "tail": "tail-cloud"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 1
+  },
+  {
+    "id": "140415",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Dawn",
+    "parts": {
+      "eyes": "eyes-hazy-2",
+      "ears": "ears-forever-late-2",
+      "mouth": "mouth-lam",
+      "horn": "horn-bumpy-2",
+      "back": "back-snail-shell",
+      "tail": "tail-granmas-fan-2"
+    },
+    "bodyShape": "Frosty",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 2
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 60
+  },
+  {
+    "id": "11412327",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-tiny-fan",
+      "mouth": "mouth-toothless-bite",
+      "horn": "horn-rose-bud",
+      "back": "back-turtle-buoy",
+      "tail": "tail-cotton-candy"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Summer2022"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Summer2022": 2
+    },
+    "isMorphed": true,
+    "morphParts": null,
+    "morphGenesHex": "0x200000000000010002c120810208000000010010100145040001001408414504000100101040c0020001000c18010002000003142841010c0000030008808506",
+    "level": 42
+  },
+  {
+    "id": "12053861",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Dawn",
+    "parts": {
+      "eyes": "eyes-fiery-gaze-2",
+      "ears": "ears-innocent-lamb",
+      "mouth": "mouth-silence-whisper",
+      "horn": "horn-piranhaplant-2",
+      "back": "back-indian-star",
+      "tail": "tail-potato-leaf-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 2
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 38
+  },
+  {
+    "id": "3673896",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-zeal",
+      "ears": "ears-rosa",
+      "mouth": "mouth-confident",
+      "horn": "horn-leaf-bug",
+      "back": "back-pumpkin",
+      "tail": "tail-carrot"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 5
+  },
+  {
+    "id": "12197854",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-confused",
+      "ears": "ears-clover",
+      "mouth": "mouth-serious",
+      "horn": "horn-cactus",
+      "back": "back-anemone",
+      "tail": "tail-carrot"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 4
+  },
+  {
+    "id": "12267656",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Bird",
+    "parts": {
+      "eyes": "eyes-robin",
+      "ears": "ears-risky-bird",
+      "mouth": "mouth-mosquito",
+      "horn": "horn-leaf-bug",
+      "back": "back-bidens",
+      "tail": "tail-the-last-one"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 1
+  },
+  {
+    "id": "12267488",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Bug",
+    "parts": {
+      "eyes": "eyes-nerdy",
+      "ears": "ears-ear-breathing",
+      "mouth": "mouth-pincer",
+      "horn": "horn-lagging",
+      "back": "back-mint",
+      "tail": "tail-iguana"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 1
+  },
+  {
+    "id": "10514832",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Bug",
+    "parts": {
+      "eyes": "eyes-neo",
+      "ears": "ears-rosa",
+      "mouth": "mouth-square-teeth",
+      "horn": "horn-parasite",
+      "back": "back-risky-beast-2",
+      "tail": "tail-fish-snack"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 34
+  },
+  {
+    "id": "12029598",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Dusk",
+    "parts": {
+      "eyes": "eyes-hazy-2",
+      "ears": "ears-innocent-lamb",
+      "mouth": "mouth-serious",
+      "horn": "horn-rose-bud",
+      "back": "back-turnip-2",
+      "tail": "tail-snake-jar-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 38
+  },
+  {
+    "id": "12267888",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-papi",
+      "ears": "ears-peace-maker",
+      "mouth": "mouth-lam",
+      "horn": "horn-bumpy",
+      "back": "back-anemone",
+      "tail": "tail-cattail"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 1
+  },
+  {
+    "id": "12270384",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Dawn",
+    "parts": {
+      "eyes": "eyes-tricky",
+      "ears": "ears-gill",
+      "mouth": "mouth-square-teeth",
+      "horn": "horn-strawberry-shortcake",
+      "back": "back-pigeon-post",
+      "tail": "tail-pupae"
+    },
+    "bodyShape": "Fuzzy",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 1
+  },
+  {
+    "id": "7811186",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-papi",
+      "ears": "ears-clover",
+      "mouth": "mouth-serious",
+      "horn": "horn-cactus",
+      "back": "back-pumpkin",
+      "tail": "tail-carrot"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 32
+  },
+  {
+    "id": "12018780",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-gecko",
+      "ears": "ears-friezard-2",
+      "mouth": "mouth-silence-whisper",
+      "horn": "horn-strawberry-shortcake-2",
+      "back": "back-green-thorns-2",
+      "tail": "tail-cottontail"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 58
+  },
+  {
+    "id": "11300692",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Mech",
+    "parts": {
+      "eyes": "eyes-gero",
+      "ears": "ears-inkling",
+      "mouth": "mouth-dark-kiss-2",
+      "horn": "horn-dual-blade",
+      "back": "back-hero",
+      "tail": "tail-rice"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 38
+  },
+  {
+    "id": "11610184",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Beast",
+    "parts": {
+      "eyes": "eyes-chubby",
+      "ears": "ears-nyan",
+      "mouth": "mouth-nut-cracker",
+      "horn": "horn-dual-blade",
+      "back": "back-shrunken-skulls-2",
+      "tail": "tail-gravel-ant"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 34
+  },
+  {
+    "id": "11474436",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-gecko",
+      "ears": "ears-small-frill",
+      "mouth": "mouth-kotaro",
+      "horn": "horn-leaf-bug",
+      "back": "back-nightmare-wings-2",
+      "tail": "tail-tiny-dino"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 29
+  },
+  {
+    "id": "11673722",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Dawn",
+    "parts": {
+      "eyes": "eyes-mavis",
+      "ears": "ears-lotus",
+      "mouth": "mouth-doombringer-2",
+      "horn": "horn-incisor",
+      "back": "back-pumpkin-2",
+      "tail": "tail-wall-gecko"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 39
+  },
+  {
+    "id": "7662114",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Dusk",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-belieber",
+      "mouth": "mouth-lam-2",
+      "horn": "horn-dark-antenna-2",
+      "back": "back-kingfisher",
+      "tail": "tail-nimo"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 30
+  },
+  {
+    "id": "1904749",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Bird",
+    "parts": {
+      "eyes": "eyes-mavis",
+      "ears": "ears-early-bird",
+      "mouth": "mouth-doombringer-2",
+      "horn": "horn-kestrel",
+      "back": "back-cupid",
+      "tail": "tail-the-last-one"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 30
+  },
+  {
+    "id": "12110727",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-confused",
+      "ears": "ears-clover",
+      "mouth": "mouth-serious",
+      "horn": "horn-trump",
+      "back": "back-shrunken-skulls-2",
+      "tail": "tail-carrot"
+    },
+    "bodyShape": "Fuzzy",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 39
+  },
+  {
+    "id": "2584965",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Beast",
+    "parts": {
+      "eyes": "eyes-confused",
+      "ears": "ears-blood-sucker-2",
+      "mouth": "mouth-goda",
+      "horn": "horn-dual-blade",
+      "back": "back-anemone",
+      "tail": "tail-rice-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 45
+  },
+  {
+    "id": "11998619",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-cucumber-slice-2",
+      "ears": "ears-innocent-lamb-2",
+      "mouth": "mouth-silence-whisper-2",
+      "horn": "horn-piranhaplant-2",
+      "back": "back-bidens-2",
+      "tail": "tail-cottontail"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": true,
+    "morphParts": null,
+    "morphGenesHex": "0x180000000000010001404020820800000003000c206105080003000c2861430a000300002800c0060002060c1861020a0003000c1860c3060001000008414304",
+    "level": 60
+  },
+  {
+    "id": "11810229",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-neo",
+      "ears": "ears-inkling",
+      "mouth": "mouth-poisonous-pincer-2",
+      "horn": "horn-shoal-star",
+      "back": "back-garish-worm",
+      "tail": "tail-cottontail"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 47
+  },
+  {
+    "id": "11321482",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-papi",
+      "ears": "ears-lotus",
+      "mouth": "mouth-dark-kiss-2",
+      "horn": "horn-bamboo-shoot",
+      "back": "back-garish-worm",
+      "tail": "tail-cattail"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 49
+  },
+  {
+    "id": "11489652",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Beast",
+    "parts": {
+      "eyes": "eyes-chubby",
+      "ears": "ears-zen",
+      "mouth": "mouth-dark-kiss-2",
+      "horn": "horn-dual-blade",
+      "back": "back-hero",
+      "tail": "tail-shiba"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 38
+  },
+  {
+    "id": "11638164",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-topaz",
+      "ears": "ears-sakura",
+      "mouth": "mouth-axie-kiss",
+      "horn": "horn-incisor",
+      "back": "back-watering-can-2",
+      "tail": "tail-hot-butt-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 28
+  },
+  {
+    "id": "4722182",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-bookworm",
+      "ears": "ears-tassels-2",
+      "mouth": "mouth-risky-fish",
+      "horn": "horn-dark-antenna-2",
+      "back": "back-watering-can",
+      "tail": "tail-nimo"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 40
+  },
+  {
+    "id": "9838561",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-neo",
+      "ears": "ears-earwing",
+      "mouth": "mouth-zigzag-2",
+      "horn": "horn-little-branch",
+      "back": "back-shrunken-skulls-2",
+      "tail": "tail-hot-butt"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 35
+  },
+  {
+    "id": "12075228",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Dawn",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-inkling",
+      "mouth": "mouth-catfish",
+      "horn": "horn-teal-shell",
+      "back": "back-timber",
+      "tail": "tail-evil-eye-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 32
+  },
+  {
+    "id": "8589356",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-cucumber-slice",
+      "ears": "ears-sakura",
+      "mouth": "mouth-serious",
+      "horn": "horn-killah-clamp-2",
+      "back": "back-sandal",
+      "tail": "tail-yam-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 39
+  },
+  {
+    "id": "11252728",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Bug",
+    "parts": {
+      "eyes": "eyes-little-peas-2",
+      "ears": "ears-blood-sucker-2",
+      "mouth": "mouth-mosquito",
+      "horn": "horn-trump",
+      "back": "back-spiky-wing",
+      "tail": "tail-fish-snack"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 35
+  },
+  {
+    "id": "4765208",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-possessed-lotus-2",
+      "mouth": "mouth-pincer-2",
+      "horn": "horn-rose-bud",
+      "back": "back-pumpkin",
+      "tail": "tail-carrot"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 37
+  },
+  {
+    "id": "11849566",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-blossom",
+      "ears": "ears-small-frill",
+      "mouth": "mouth-tiny-turtle",
+      "horn": "horn-piranhaplant-2",
+      "back": "back-croc",
+      "tail": "tail-yam-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 33
+  },
+  {
+    "id": "9694791",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-scar",
+      "ears": "ears-sidebarb",
+      "mouth": "mouth-kotaro",
+      "horn": "horn-killah-clamp-2",
+      "back": "back-sandal",
+      "tail": "tail-snake-jar-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 47
+  },
+  {
+    "id": "12102753",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Dawn",
+    "parts": {
+      "eyes": "eyes-nerdy",
+      "ears": "ears-innocent-lamb",
+      "mouth": "mouth-silence-whisper",
+      "horn": "horn-dark-antenna-2",
+      "back": "back-sponge",
+      "tail": "tail-koi"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 54
+  },
+  {
+    "id": "8648542",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-hypnotized-2",
+      "ears": "ears-clover",
+      "mouth": "mouth-pincer",
+      "horn": "horn-leaf-bug",
+      "back": "back-pumpkin",
+      "tail": "tail-hatsune"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 32
+  },
+  {
+    "id": "11275476",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Bug",
+    "parts": {
+      "eyes": "eyes-kotaro",
+      "ears": "ears-larva",
+      "mouth": "mouth-pincer",
+      "horn": "horn-dark-antenna-2",
+      "back": "back-sandal",
+      "tail": "tail-post-fight"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 46
+  },
+  {
+    "id": "3088",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Beast",
+    "parts": {
+      "eyes": "eyes-little-peas",
+      "ears": "ears-clover",
+      "mouth": "mouth-kotaro",
+      "horn": "horn-imp",
+      "back": "back-tri-spikes",
+      "tail": "tail-cottontail"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 3
+  },
+  {
+    "id": "744",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-little-peas",
+      "ears": "ears-nimo",
+      "mouth": "mouth-pincer",
+      "horn": "horn-bamboo-shoot",
+      "back": "back-shiitake",
+      "tail": "tail-ant"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 8
+  },
+  {
+    "id": "11396635",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-hypnotized-2",
+      "ears": "ears-rosa",
+      "mouth": "mouth-herbivore",
+      "horn": "horn-cactus",
+      "back": "back-scarab",
+      "tail": "tail-carrot"
+    },
+    "bodyShape": "Fuzzy",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 49
+  },
+  {
+    "id": "7042597",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-confused",
+      "ears": "ears-lotus",
+      "mouth": "mouth-serious",
+      "horn": "horn-leaf-bug",
+      "back": "back-shrunken-skulls-2",
+      "tail": "tail-hot-butt"
+    },
+    "bodyShape": "Fuzzy",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 49
+  },
+  {
+    "id": "2597720",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-lucas",
+      "ears": "ears-sidebarb",
+      "mouth": "mouth-poisonous-pincer-2",
+      "horn": "horn-bumpy",
+      "back": "back-blue-moon",
+      "tail": "tail-the-last-one-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 30
+  },
+  {
+    "id": "3737443",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-papi",
+      "ears": "ears-clover",
+      "mouth": "mouth-serious",
+      "horn": "horn-cactus",
+      "back": "back-shrunken-skulls-2",
+      "tail": "tail-carrot"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 41
+  },
+  {
+    "id": "8227746",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-confused",
+      "ears": "ears-tiny-fan",
+      "mouth": "mouth-doombringer-2",
+      "horn": "horn-antenna-2",
+      "back": "back-bone-sail",
+      "tail": "tail-nimo"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 45
+  },
+  {
+    "id": "12122646",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Dusk",
+    "parts": {
+      "eyes": "eyes-mavis",
+      "ears": "ears-early-bird",
+      "mouth": "mouth-little-owl",
+      "horn": "horn-killah-clamp-2",
+      "back": "back-tri-feather",
+      "tail": "tail-the-last-one"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 30
+  },
+  {
+    "id": "4089514",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-zeal",
+      "ears": "ears-blood-sucker-2",
+      "mouth": "mouth-tiny-turtle",
+      "horn": "horn-lagging",
+      "back": "back-watering-can",
+      "tail": "tail-thorny-caterpillar"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 49
+  },
+  {
+    "id": "1616112",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-little-owl",
+      "ears": "ears-possessed-lotus-2",
+      "mouth": "mouth-lam",
+      "horn": "horn-little-branch",
+      "back": "back-raven",
+      "tail": "tail-potato-leaf"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 49
+  },
+  {
+    "id": "12100803",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Dusk",
+    "parts": {
+      "eyes": "eyes-chubby",
+      "ears": "ears-pink-cheek",
+      "mouth": "mouth-poisonous-pincer-2",
+      "horn": "horn-dual-blade",
+      "back": "back-cupid",
+      "tail": "tail-gerbil"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 57
+  },
+  {
+    "id": "12116439",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Dusk",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-bubblemaker",
+      "mouth": "mouth-poisonous-pincer-2",
+      "horn": "horn-scaly-spear",
+      "back": "back-scarab",
+      "tail": "tail-cottontail"
+    },
+    "bodyShape": "BigYak",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 40
+  },
+  {
+    "id": "12112198",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Bug",
+    "parts": {
+      "eyes": "eyes-kotaro",
+      "ears": "ears-innocent-lamb",
+      "mouth": "mouth-poisonous-pincer-2",
+      "horn": "horn-wing-horn",
+      "back": "back-tri-feather",
+      "tail": "tail-granmas-fan"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 57
+  },
+  {
+    "id": "5412",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-nerdy",
+      "ears": "ears-puppy",
+      "mouth": "mouth-risky-fish",
+      "horn": "horn-incisor-2",
+      "back": "back-anemone",
+      "tail": "tail-potato-leaf-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 42
+  },
+  {
+    "id": "2150348",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Bug",
+    "parts": {
+      "eyes": "eyes-kotaro",
+      "ears": "ears-beetle-spike",
+      "mouth": "mouth-herbivore",
+      "horn": "horn-unko",
+      "back": "back-timber",
+      "tail": "tail-evil-eye-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 39
+  },
+  {
+    "id": "7707",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-blossom-2",
+      "ears": "ears-leaf-bug",
+      "mouth": "mouth-square-teeth",
+      "horn": "horn-cactus",
+      "back": "back-mint-2",
+      "tail": "tail-cloud"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 21
+  },
+  {
+    "id": "11195487",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-papi",
+      "ears": "ears-possessed-lotus-2",
+      "mouth": "mouth-silence-whisper",
+      "horn": "horn-cactus",
+      "back": "back-sandal",
+      "tail": "tail-cattail"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 50
+  },
+  {
+    "id": "11599840",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-blossom",
+      "ears": "ears-small-frill",
+      "mouth": "mouth-tiny-turtle",
+      "horn": "horn-piranhaplant-2",
+      "back": "back-green-thorns",
+      "tail": "tail-thorny-caterpillar-2"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 35
+  },
+  {
+    "id": "9923946",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Dusk",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-beetle-spike",
+      "mouth": "mouth-cute-bunny",
+      "horn": "horn-dark-antenna-2",
+      "back": "back-snail-shell",
+      "tail": "tail-gravel-ant"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 50
+  },
+  {
+    "id": "5033199",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-blood-sucker-2",
+      "mouth": "mouth-tiny-turtle",
+      "horn": "horn-lagging",
+      "back": "back-cupid",
+      "tail": "tail-granmas-fan"
+    },
+    "bodyShape": "Fuzzy",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 49
+  },
+  {
+    "id": "6206250",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-papi",
+      "ears": "ears-hollow",
+      "mouth": "mouth-poisonous-pincer-2",
+      "horn": "horn-leaf-bug",
+      "back": "back-snail-shell",
+      "tail": "tail-wall-gecko"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 50
+  },
+  {
+    "id": "11763329",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-papi",
+      "ears": "ears-inkling",
+      "mouth": "mouth-doubletalk",
+      "horn": "horn-dark-antenna-2",
+      "back": "back-garish-worm",
+      "tail": "tail-tadpole"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 47
+  },
+  {
+    "id": "11624708",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Dusk",
+    "parts": {
+      "eyes": "eyes-tricky",
+      "ears": "ears-lotus",
+      "mouth": "mouth-razor-bite",
+      "horn": "horn-dark-antenna-2",
+      "back": "back-garish-worm",
+      "tail": "tail-gravel-ant"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 38
+  },
+  {
+    "id": "6715176",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Beast",
+    "parts": {
+      "eyes": "eyes-confused",
+      "ears": "ears-blood-sucker-2",
+      "mouth": "mouth-nut-cracker",
+      "horn": "horn-dual-blade",
+      "back": "back-jaguar",
+      "tail": "tail-the-last-one"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 14
+  },
+  {
+    "id": "24194",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Plant",
+    "parts": {
+      "eyes": "eyes-scar",
+      "ears": "ears-peace-maker",
+      "mouth": "mouth-silence-whisper",
+      "horn": "horn-scaly-spoon",
+      "back": "back-red-ear",
+      "tail": "tail-granmas-fan"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 9
+  },
+  {
+    "id": "708717",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Bird",
+    "parts": {
+      "eyes": "eyes-fiery-gaze-2",
+      "ears": "ears-rosa",
+      "mouth": "mouth-little-owl",
+      "horn": "horn-trump-2",
+      "back": "back-hermit",
+      "tail": "tail-granmas-fan"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 35
+  },
+  {
+    "id": "1140742",
+    "ownerWallet": "0x14382ac192687c7c8c15cc471ba3f942b0dae83e",
+    "class": "Beast",
+    "parts": {
+      "eyes": "eyes-chubby",
+      "ears": "ears-possessed-lotus-2",
+      "mouth": "mouth-goda-2",
+      "horn": "horn-imp",
+      "back": "back-ronin",
+      "tail": "tail-nimo"
+    },
+    "bodyShape": "Fuzzy",
+    "specialGenes": [
+      "Nightmare"
+    ],
+    "collectible": true,
+    "genesisTitle": null,
+    "genesisParts": {
+      "Nightmare": 1
+    },
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 39
   }
 ];
