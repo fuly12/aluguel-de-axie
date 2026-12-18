@@ -20104,7 +20104,7 @@ const AXIE_DATA = [
     "isMorphed": false,
     "morphParts": null,
     "morphGenesHex": null,
-    "level": 14
+    "level": 15
   },
   {
     "id": "2641068",
