@@ -970,28 +970,6 @@ const AXIE_DATA = [
     "level": 9
   },
   {
-    "id": "1485447",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Plant",
-    "parts": {
-      "eyes": "eyes-gero",
-      "ears": "ears-rosa",
-      "mouth": "mouth-doubletalk",
-      "horn": "horn-rose-bud",
-      "back": "back-mint",
-      "tail": "tail-ranchu"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
     "id": "1514225",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Plant",
@@ -1002,28 +980,6 @@ const AXIE_DATA = [
       "horn": "horn-rose-bud",
       "back": "back-pumpkin",
       "tail": "tail-iguana"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
-    "id": "1535955",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Plant",
-    "parts": {
-      "eyes": "eyes-sleepless",
-      "ears": "ears-clover",
-      "mouth": "mouth-serious",
-      "horn": "horn-leaf-bug",
-      "back": "back-tri-feather",
-      "tail": "tail-carrot"
     },
     "bodyShape": "Normal",
     "specialGenes": [],
@@ -1254,28 +1210,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 20
-  },
-  {
-    "id": "2077625",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-kotaro",
-      "ears": "ears-inkling",
-      "mouth": "mouth-lam",
-      "horn": "horn-oranda",
-      "back": "back-sandal",
-      "tail": "tail-hatsune"
-    },
-    "bodyShape": "Fuzzy",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
   },
   {
     "id": "2205940",
@@ -1764,28 +1698,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 44
-  },
-  {
-    "id": "2923345",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-clear",
-      "ears": "ears-bubblemaker",
-      "mouth": "mouth-goda",
-      "horn": "horn-oranda",
-      "back": "back-goldfish",
-      "tail": "tail-navaga"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
   },
   {
     "id": "2948946",
@@ -2434,28 +2346,6 @@ const AXIE_DATA = [
     "level": 9
   },
   {
-    "id": "4009558",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Plant",
-    "parts": {
-      "eyes": "eyes-little-owl",
-      "ears": "ears-lotus",
-      "mouth": "mouth-doubletalk",
-      "horn": "horn-cactus",
-      "back": "back-pumpkin",
-      "tail": "tail-carrot"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
     "id": "4052162",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Aquatic",
@@ -2856,28 +2746,6 @@ const AXIE_DATA = [
     "level": 9
   },
   {
-    "id": "4943411",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-blossom",
-      "ears": "ears-bubblemaker",
-      "mouth": "mouth-lam",
-      "horn": "horn-oranda",
-      "back": "back-anemone",
-      "tail": "tail-navaga"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
     "id": "4967624",
     "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
     "class": "Aquatic",
@@ -3002,28 +2870,6 @@ const AXIE_DATA = [
       "horn": "horn-cactus",
       "back": "back-pumpkin",
       "tail": "tail-hot-butt"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 9
-  },
-  {
-    "id": "5038221",
-    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-scar",
-      "ears": "ears-inkling",
-      "mouth": "mouth-risky-fish",
-      "horn": "horn-babylonia",
-      "back": "back-perch",
-      "tail": "tail-koi"
     },
     "bodyShape": "Normal",
     "specialGenes": [],
@@ -10458,28 +10304,6 @@ const AXIE_DATA = [
     "level": 1
   },
   {
-    "id": "1289039",
-    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-sleepless",
-      "ears": "ears-bubblemaker",
-      "mouth": "mouth-risky-fish",
-      "horn": "horn-shoal-star",
-      "back": "back-goldfish",
-      "tail": "tail-koi"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 1
-  },
-  {
     "id": "1422742",
     "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
     "class": "Aquatic",
@@ -11152,28 +10976,6 @@ const AXIE_DATA = [
       "tail": "tail-snake-jar"
     },
     "bodyShape": "Curly",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 1
-  },
-  {
-    "id": "2537774",
-    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
-    "class": "Aquatic",
-    "parts": {
-      "eyes": "eyes-telescope",
-      "ears": "ears-gill",
-      "mouth": "mouth-risky-fish",
-      "horn": "horn-clamshell",
-      "back": "back-goldfish",
-      "tail": "tail-iguana"
-    },
-    "bodyShape": "Normal",
     "specialGenes": [],
     "collectible": false,
     "genesisTitle": null,
@@ -13616,28 +13418,6 @@ const AXIE_DATA = [
     "level": 29
   },
   {
-    "id": "11671309",
-    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
-    "class": "Dawn",
-    "parts": {
-      "eyes": "eyes-bookworm",
-      "ears": "ears-innocent-lamb",
-      "mouth": "mouth-zigzag",
-      "horn": "horn-scaly-spoon",
-      "back": "back-mint",
-      "tail": "tail-fish-snack"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 22
-  },
-  {
     "id": "11681715",
     "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
     "class": "Dusk",
@@ -13662,28 +13442,6 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": "0x900000000000010001c180908410000000020600280143040001000028604302000300043021830a00010008280081040003000830a1820c000300082820c20a",
     "level": 49
-  },
-  {
-    "id": "11685997",
-    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
-    "class": "Plant",
-    "parts": {
-      "eyes": "eyes-cucumber-slice",
-      "ears": "ears-innocent-lamb",
-      "mouth": "mouth-silence-whisper",
-      "horn": "horn-rose-bud-2",
-      "back": "back-hermit",
-      "tail": "tail-cattail"
-    },
-    "bodyShape": "Normal",
-    "specialGenes": [],
-    "collectible": false,
-    "genesisTitle": null,
-    "genesisParts": {},
-    "isMorphed": false,
-    "morphParts": null,
-    "morphGenesHex": null,
-    "level": 28
   },
   {
     "id": "11701512",
@@ -21775,5 +21533,247 @@ const AXIE_DATA = [
     "morphParts": null,
     "morphGenesHex": null,
     "level": 39
+  },
+  {
+    "id": "1119489",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-little-peas",
+      "ears": "ears-pogona",
+      "mouth": "mouth-lam",
+      "horn": "horn-oranda",
+      "back": "back-goldfish",
+      "tail": "tail-thorny-caterpillar"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 9
+  },
+  {
+    "id": "2320756",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-telescope",
+      "ears": "ears-gill",
+      "mouth": "mouth-lam",
+      "horn": "horn-oranda",
+      "back": "back-goldfish",
+      "tail": "tail-yam"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 9
+  },
+  {
+    "id": "5210821",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-tricky",
+      "ears": "ears-gill",
+      "mouth": "mouth-risky-fish",
+      "horn": "horn-shoal-star",
+      "back": "back-goldfish",
+      "tail": "tail-koi"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 9
+  },
+  {
+    "id": "2324671",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-bookworm",
+      "ears": "ears-bubblemaker",
+      "mouth": "mouth-lam",
+      "horn": "horn-oranda",
+      "back": "back-goldfish",
+      "tail": "tail-fish-snack"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 9
+  },
+  {
+    "id": "4795825",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-bubblemaker",
+      "mouth": "mouth-lam",
+      "horn": "horn-oranda",
+      "back": "back-goldfish",
+      "tail": "tail-gila"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 9
+  },
+  {
+    "id": "6393690",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-inkling",
+      "mouth": "mouth-risky-fish",
+      "horn": "horn-shoal-star",
+      "back": "back-goldfish",
+      "tail": "tail-shiba"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 9
+  },
+  {
+    "id": "4310173",
+    "ownerWallet": "0x7f8d45d28cda0e4ada4b6780a7a33a3f52d5fef8",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-telescope",
+      "ears": "ears-lotus",
+      "mouth": "mouth-risky-fish",
+      "horn": "horn-shoal-star",
+      "back": "back-goldfish",
+      "tail": "tail-navaga"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 9
+  },
+  {
+    "id": "8897549",
+    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
+    "class": "Aquatic",
+    "parts": {
+      "eyes": "eyes-clear",
+      "ears": "ears-nimo",
+      "mouth": "mouth-lam",
+      "horn": "horn-anemone",
+      "back": "back-anemone",
+      "tail": "tail-nimo"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 16
+  },
+  {
+    "id": "12058913",
+    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
+    "class": "Dawn",
+    "parts": {
+      "eyes": "eyes-sleepless",
+      "ears": "ears-gill",
+      "mouth": "mouth-hungry-bird",
+      "horn": "horn-eggshell",
+      "back": "back-pigeon-post",
+      "tail": "tail-shrimp"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 28
+  },
+  {
+    "id": "4438246",
+    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
+    "class": "Reptile",
+    "parts": {
+      "eyes": "eyes-sleepless-2",
+      "ears": "ears-bubblemaker",
+      "mouth": "mouth-tiny-turtle",
+      "horn": "horn-lagging",
+      "back": "back-snail-shell",
+      "tail": "tail-snake-jar"
+    },
+    "bodyShape": "Normal",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 29
+  },
+  {
+    "id": "12051239",
+    "ownerWallet": "0xaae8248ce459912bef4e5d42f4f35d302766e664",
+    "class": "Bird",
+    "parts": {
+      "eyes": "eyes-kotaro-2",
+      "ears": "ears-earwing",
+      "mouth": "mouth-kotaro",
+      "horn": "horn-wing-horn",
+      "back": "back-tri-feather",
+      "tail": "tail-cloud"
+    },
+    "bodyShape": "Fuzzy",
+    "specialGenes": [],
+    "collectible": false,
+    "genesisTitle": null,
+    "genesisParts": {},
+    "isMorphed": false,
+    "morphParts": null,
+    "morphGenesHex": null,
+    "level": 28
   }
 ];
